@@ -1,0 +1,504 @@
+Descripcion de video en YouTube
+
+⏱️ Índice de Contenido (Timestamps)
+
+00:00:00 - Introducción a Google Antigravity
+00:01:39 - ¿Qué es Google Antigravity?
+00:02:07 - Antigravity vs Editores Tradicionales
+00:02:53 - El Cambio de Mentalidad
+00:04:16 - Cuándo Usar Cada Modelo de IA
+00:05:19 - Modos de Interacción
+00:07:18 - El Framework de Cero a Producción (5 Pasos)
+00:08:30 - Descarga e Instalación de Antigravity
+00:09:34 - Recorrido por la Interfaz
+00:10:55 - Modelos y Modos de Interacción
+00:14:39 - Configuraciones Clave
+00:16:21 - Fase #1 — Planificación
+00:16:45 - Pro Tip #01: Claude para Mapear Funcionalidades
+00:18:26 - Pro Tip #02: Especificidad y Contexto Completo de Prompts
+00:18:45 - Pro Tip #03: Pide 10 Preguntas a Antigravity
+00:20:33 - Generación del Documento de Requisitos (SRS)
+00:22:38 - Fase #2 — Diseño: UX/UI y Arquitectura del Back-End
+00:23:12 - Diseño del Front-End (usando Dribbble)
+00:24:31 - Refinamiento del Modelo de Datos y APIs
+00:25:22 - Revisión y Aprobación del Plan
+00:26:42 - Reglas Personalizadas (Rules)
+00:28:32 - Custom Workflows
+00:29:53 - Artefactos
+00:30:11 - Fase #3 — Desarrollo Front-End
+00:31:50 - Qué es MCP (Model Context Protocol)
+00:33:42 - Conexión a Supabase MCP Server
+00:35:01 - Fase #3 — Desarrollo Back-End
+00:36:01 - Open Agent Manager: Múltiples Agentes en Simultáneo
+00:37:27 - Playground: Tu Espacio de Experimentos
+00:40:11 - Revisión de la App Completa (Front-End + Back-End)
+00:42:00 - Fase #4 — Testing (usando Browser Agent)
+00:44:56 - Power Tip: Comentarios sobre Capturas de Pantalla
+00:45:34 - Fase #5 — Despliegue en Producción
+00:46:03 - Conexión con GitHub MCP Server
+00:47:51 - Power Tip: Push Optimizado del Proyecto a GitHub
+00:49:13 - Deploy en Vercel: Variables de Entorno y Publish
+00:51:20 - La App de Habit Tracker en Producción
+00:52:10 - Lo Que Se Viene: Antigravity Skills
+
+-- 
+
+Chapter 1: Introducción a Google Antigravity
+0:000 secondsGoogle Antiravity es la herramienta más poderosa ahora mismo para crear aplicaciones, pero [música] solo si sabes usarla de la manera correcta. La
+0:077 secondsmayoría de las personas están usando antigravity a un 20%, pasa más tiempo fixiando errores que creando nuevas funcionalidades. Lo tratan como si fuera
+0:1616 secondsun editor de código [música] más. No hay estructura y menos una metodología clara. Hoy no solo aprenderás a usar
+0:2222 secondsAntigravity a un 95%, sino que también dominarás por completo la metodología que uso para construir aplicaciones 10
+0:3030 secondsveces más rápido y lanzarlas a producción. En este video aprenderás a construir una aplicación web desde el cero absoluto, partiendo desde la
+0:3838 secondsplanificación hasta el despliegue de la misma en producción, paso a paso y sin importar si antes has codiado o no. Lo
+0:4646 secondsúnico y más importante aquí es un cambio de mentalidad en donde pasamos de ser los programadores a ser quien orquesta a los agentes que escribirán el código por
+0:5454 secondsnosotros y hasta incluso aprenderemos también a usar múltiples agentes en simultáneo. Si te quedas hasta el final, te prometo que habrás construido una
+1:011 minute, 1 secondaplicación full stack desde cero, lista para ser usada en la web y solo en cuestión de minutos. Pero lo más importante de todo este video, habrás cambiado la forma en como piensas y
+1:101 minute, 10 secondsconstruyes software para siempre. Si esta es tu primera vez aquí, yo soy un Rafael y durante los últimos 21 meses he construido más de 100 [música] proyectos
+1:181 minute, 18 secondsde automatizaciones e inteligencia artificial. Mi objetivo principal con este canal es ayudar a aquellas personas que se están iniciando en este nuevo mundo y quieren avanzar mucho más
+1:261 minute, 26 secondsrápido. Es por esa razón que en este canal comparto absolutamente todo lo que me funciona para que tú puedas impulsar tus proyectos de inteligencia artificial de manera mucho más efectiva. Así que
+1:351 minute, 35 secondsdéjame decirte, si eres nuevo en este canal, estás en el lugar indicado. Así que sin más que decir, modo concentración. Y empezamos. En primer lugar, ¿qué es Google Anti Gravity?
+Chapter 2: ¿Qué es Google Antigravity?
+1:451 minute, 45 secondsNosotros muy probablemente estemos familiarizados con los editores de código tradicionales. Tal vez sepamos simplemente de su existencia o tal vez
+1:531 minute, 53 secondstambién hayamos ya antes intentado desarrollar alguna aplicación o alguna automatización con alguno de estos. Tal vez les suene, por ejemplo, Cursor,
+2:022 minutes, 2 secondsVisual Studio Code o también Winsorf, que son editores de código tradicionales. Google Antigravity, a
+Chapter 3: Antigravity vs Editores Tradicionales
+2:092 minutes, 9 secondsdiferencia de estos tres, es lo que le sigue a los editores de código tradicionales. Es un editor de código agéntico. Y aquí viene la primera gran
+2:162 minutes, 16 secondsdiferencia entre los editores de código tradicionales y Google Antigravity. Y es que en los editores de código tradicionales la forma de trabajar es que el humano es quien escribe el
+2:252 minutes, 25 secondscódigo, mientras que los agentes son quienes lo asisten más no desarrollan dicho código. En Google Antigravity, un editor de código agéntico es este agente
+2:332 minutes, 33 secondsquien se pone manos a la obra y comienza a ejecutar, modificar, testear y también más adelante desplegar distintas funcionalidades a lo largo de todo un
+2:422 minutes, 42 secondsproyecto de código. Básicamente, en simples palabras, Google Antiravity es un editor de código agéntico potenciado por inteligencia artificial para poder
+2:512 minutes, 51 secondsperformar flujos agénticos de desarrollo. Comprender esta primera diferencia entre los editores de código tradicionales y Google Antiravity es la
+Chapter 4: El Cambio de Mentalidad
+2:592 minutes, 59 secondsbase para poner en práctica el siguiente cambio de mentalidad. Y es que antes nosotros éramos quienes escribíamos el
+3:073 minutes, 7 secondscódigo con asistencia de la inteligencia artificial. Es decir, antes los humanos éramos los ejecutores, pero claro, con la llegada de Google Antiravity somos
+3:163 minutes, 16 secondsnosotros quienes orquestamos a estos agentes para que ellos mismos sean quienes generen el código por nosotros.
+3:233 minutes, 23 secondsEs decir, ahora somos los orquestadores.
+3:263 minutes, 26 secondsY esto es muy importante porque con esto rompemos dos limitantes muy importantes.
+3:313 minutes, 31 secondsEn primer lugar, no necesitamos saber programar a un 100%. Pero sí, ojo, y que con esto no les mientan. Sí, es
+3:383 minutes, 38 secondsimportante saber los fundamentos, saber exactamente cómo fluyen los datos a través de las aplicaciones, cuál es la infraestructura para poder construir
+3:473 minutes, 47 secondsestas. Y en segundo lugar, también sabemos que ahora podemos aprovechar mucho más el tiempo de desarrollo, no solo trabajando con un único agente,
+3:543 minutes, 54 secondssino que también desplegando múltiples agentes en nuestro proyecto en simultáneo. Google Anti Gravity es una herramienta realmente poderosa y es que
+4:024 minutes, 2 secondshoy en día centralizan los modelos más sofisticados en un mismo entorno de trabajo. Por ejemplo, algunos modelos super avanzados como lo son GPT5,
+4:114 minutes, 11 secondstambién Yemini 3.1 Pro y también Cloud Set Opus. Ahora, hay un punto muy importante, el cual destacaremos más
+Chapter 5: Cuándo Usar Cada Modelo de IA
+4:194 minutes, 19 secondsadelante, pero que es muy importante mencionar desde ahora, y es que cada uno de estos modelos tenemos que conocer exactamente para qué lo vamos a usar.
+4:264 minutes, 26 secondsEsa es una de las principales clave al momento de usar Antigravity. Y es que no podemos usar cada uno de estos modelos al azar. De hecho, tenemos que saber
+4:344 minutes, 34 secondsexactamente para qué funciona cada uno de estos modelos en su mejor performance. Por ejemplo, si vamos a usar el modelo de GPT5, muy
+4:414 minutes, 41 secondsprobablemente lo usemos para tareas rápidas, tareas ss simples, tareas que queremos terminar ya. Pero, ¿qué pasa si, por ejemplo, queremos usar Genite
+4:504 minutes, 50 seconds3.1 Pro? Sabemos que este modelo tiene capacidades avanzadas para crear interfaces visuales super atractivas y super intuitivas. Entonces, claramente
+4:594 minutes, 59 secondslo utilizaríamos para ese fin. Y por último, para el backend, la lógica compleja, la lógica de negocio super avanzada. Tendremos al modelo más poderoso actualmente de todo el planeta.
+5:085 minutes, 8 secondsClot Opus o también Clot Sonet. Entonces es super importante destacar esto porque Antigit hoy en día tiene a todos estos modelos a nuestra disponibilidad para
+5:175 minutes, 17 secondspoder usar dentro de su entorno de trabajo. Ahora bien, hay un punto muy importante que destacar aquí y son los modos de interacción con el gente y es que claro, hemos pasado de ser quienes
+Chapter 6: Modos de Interacción
+5:255 minutes, 25 secondsprograman a ser quienes orquestan a estos programadores y para ello tenemos que tener en cuenta algunos fundamentos super esenciales y también un poco de
+5:325 minutes, 32 secondscriterio para saber interactuar con estos agentes. Y es que claro, si tenemos que mandarle a hacer la tarea a alguien por nosotros, tenemos que darle un contexto siempre completo y también
+5:415 minutes, 41 secondssaber diferenciar dos fases super importantes, las cuales replicaremos exactamente cómo funcionan, por ejemplo, en el aspecto humano, pero ahora aterrizadas al aspecto agéntico, que es
+5:505 minutes, 50 secondsprimero tenemos que planificar y luego de planificar y saber exactamente cómo plantear la tarea, cómo abordarla, qué funcionalidades va a tener nuestra aplicación, puedes recién pasar a la
+5:585 minutes, 58 secondsprogramación y es precisamente por eso que existen dos modos de interacción con el agente de Google Antigravity y son, en primer lugar, lugar la etapa de planificación y la etapa de ejecución,
+6:086 minutes, 8 secondsla cual se conoce como el modo de interacción fast, en donde la gente pasa directamente a ejecutar y a desarrollar código. En resumen, la fase de
+6:156 minutes, 15 secondsplanificación sería como pensar antes de actuar y la fase de ejecución sería ejecutar rápido una vez conocemos cuál
+6:226 minutes, 22 secondses la dirección correcta. Entonces, amado resumen, sabemos que estamos ahora mismo trabajando en un editor de código
+6:296 minutes, 29 secondsagéntico. Eso es uno. Después sabemos que ahora mismo no tenemos que entrar a conocer exactamente cómo escribir cada línea de código porque hemos cambiado
+6:376 minutes, 37 secondsnuestra mentalidad. Sabemos que vamos a dirigir a orquestar a estos agentes para que escriban el código por nosotros y para ello tenemos que saber hacer unos
+6:456 minutes, 45 secondsprompts bastante buenos, precisos. En tercer lugar, pues tenemos aquí a nuestra disposición a los modelos más avanzados del mundo y también en cuarto
+6:526 minutes, 52 secondslugar sabemos cómo interactuar en dos fases con este agente, ya sea o bien planificando en primer lugar o bien en segundo lugar ejecutando las tareas.
+6:596 minutes, 59 secondsPero claro, nos falta algo muy importante y es la metodología, la estructura que seguiremos, el paso a paso que tenemos que seguir y también las herramientas que podemos utilizar
+7:077 minutes, 7 secondspara poder desplegar estas aplicaciones de manera mucho más rápida y efectiva. Y en este caso, por esa razón, les presento a este framework de cera producción que hoy en día, actualmente uso y me ha dado muy buenos resultados.
+Chapter 7: El Framework de Cero a Producción (5 Pasos)
+7:187 minutes, 18 secondsSon cinco pasos específicos y partimos de la planificación, en donde nuestro principal objetivo será construir un
+7:257 minutes, 25 secondsdocumento, el cual especifique de manera supercara y detallada cuáles son las funcionalidades de nuestra aplicación.
+7:327 minutes, 32 secondsEn segundo lugar, tenemos a la fase de diseño, en donde diseñaremos no solo la interfaz visual, sino también el modelo de datos que tendrá nuestra aplicación,
+7:417 minutes, 41 secondslas APIs y también toda la lógica interna que va a ejecutar nuestra aplicación. Estos dos son la base más
+7:497 minutes, 49 secondscrítica y fundamental para que todos los siguientes pasos sean ejecutados de manera correcta y también en una buena dirección por parte de la gente. En
+7:577 minutes, 57 secondstercer lugar, por ende, pues tenemos el desarrollo como resultado de estas dos etapas previas de planificación. Pasamos directamente ahora a ejecutar, a
+8:048 minutes, 4 secondsconstruir nuestra aplicación para después, pues, evidentemente probarla de manera iterativa y por último, desplegarla. Este es un framework el
+8:138 minutes, 13 secondscual vamos a realizar paso a paso en este video y vas a aprenderlo, dominarlo y darte cuenta que es sencillo. Además, para cada uno de estos usaremos
+8:218 minutes, 21 secondsdistintas herramientas para incluso acelerar y agilizar mucho más este proceso. Este es el framework de cero a producción, el cual te permitirá construir aplicaciones 10 veces más
+Chapter 8: Descarga e Instalación de Antigravity
+8:308 minutes, 30 secondsrápido. Entonces, ahora sí, pasemos manos a la obra y comenzamos con este proyecto. Comenzamos entonces descargando e instalando Google
+8:388 minutes, 38 secondsAntiravity en nuestro ordenador y en este caso nos dirigimos a la siguiente dirección web, Antigravity Google o simplemente tipear en el navegador de nuestra preferencia Google Antiravity.
+8:468 minutes, 46 secondsEn este caso pues voy a proceder a hacer el download para Windows, pero claro, tenemos que seleccionar exactamente cuál de estas dos versiones nos corresponde.
+8:538 minutes, 53 seconds¿Cómo podemos saber cuál de estas dos nos corresponde? Ob bien, si estamos usando Linux o MacOS, pues simplemente podemos dirigirnos a nuestro about your PC y ver exactamente la parte del system
+9:029 minutes, 2 secondscuál es nuestro tipo de procesador. En este caso, mi procesador es X64 y por ende pasaría directamente a hacer la descarga del mismo. En este caso ya
+9:119 minutes, 11 secondstengo instalada Antigravity, así que pasaremos directamente al entorno de trabajo. Perfecto, ya estamos dentro de Google Antigravity y lo primero que veremos será la siguiente interfaz
+9:199 minutes, 19 secondsvisual. En este caso podemos ver tres columnas para, en primer lugar el explorador, en segundo lugar el editor de código y en tercer lugar el agente.
+9:279 minutes, 27 secondsCabe resaltar que también a la izquierda, al mismo estilo de editores de código tradicionales, tenemos las distintas herramientas para buscar, por ejemplo, archivos dentro de nuestro proyecto. También ver exactamente cuáles
+Chapter 9: Recorrido por la Interfaz
+9:369 minutes, 36 secondsson las ramas git para nuestro versionamiento y después más importante, la parte de abajo, poder instalar ciertas extensiones a usar dentro del
+9:439 minutes, 43 secondsmismo. Ahora bien, en este caso tenemos el explorador de archivos. Vamos a ver que a medida que vayamos avanzando en nuestro proyecto, el agente de Antigravity irá generando nuevos
+9:519 minutes, 51 secondsarchivos de código. Cada uno de estos los podremos visualizar en esta primera columna. Luego viene la columna de el editor de código, en donde el agente
+9:589 minutes, 58 secondspodrá escribir cada código de cada archivo. Y aquí es donde precisamente podremos ver los cambios, actualizaciones y demás de cada archivo de código. Por último, tenemos en la
+10:0610 minutes, 6 secondstercera columna a la gente de Google Antigravity. Pero claro, para ello, en primer lugar, tenemos que loguearnos.
+10:1110 minutes, 11 secondsAsí que para loguearnos simplemente le damos clic al botón de login y seleccionamos nuestra cuenta de Google.
+10:1610 minutes, 16 secondsLo primero que haremos entonces será crear nuestro primer proyecto en Google Antigravity. Para ello nos dirigimos al botón de Open Folder y aquí, por ejemplo, podemos seleccionar cualquier carpeta en la que vayamos a trabajar.
+10:2410 minutes, 24 secondsPor ejemplo, en este caso yo voy a seleccionar la carpeta de proyectos 2026 en donde crearé una nueva carpeta, la cual llamaré Antigravity. selecciono
+10:3210 minutes, 32 secondsdicha carpeta para poder abrirla dentro de nuestro editor de código. Simplemente le damos clic a la opción de justo.
+10:4010 minutes, 40 secondsAhora bien, vamos a tener aquí nuestra primera interacción con el agente Antigravity, pero antes tenemos que ver exactamente cuáles son las opciones que este nos brinda. Y es que la interacción
+10:4710 minutes, 47 secondscon esta gente no solamente consiste en escribir texto como si estuviésemos chateando con él, sino más bien en darle contexto completo de lo que queremos construir. Y para ello tenemos distintas
+Chapter 10: Modelos y Modos de Interacción
+10:5610 minutes, 56 secondsopciones. En primer lugar, podemos introducirle distintos recursos, como por ejemplo imágenes. También podemos hacer menciones de archivos que iremos
+11:0411 minutes, 4 secondscreando y también poder desencadenar workflows. Cada uno de estos puntos los iremos viendo más adelante, pero por ejemplo, si yo quisiera subirle algún screenshot de alguna pantalla,
+11:1311 minutes, 13 secondssimplemente tendría que seleccionar aquí la opción de media para poder subir las imágenes. Y ahora bien, lo que les comentaba antes, los modos de interacción de la gente, hay dos modos
+11:2011 minutes, 20 secondsde interacción, planificación y también fast, que es el de ejecución. cuando la gente pasa directamente a ejecutar la tarea. Y aquí tenemos que pensar, como
+11:2911 minutes, 29 secondsles comenté anteriormente, la forma en cómo trabajamos cuando delegamos una tarea. Primero se tiene que hacer la planificación para que posteriormente, y
+11:3611 minutes, 36 secondsesto es crítico, nosotros mismos aprobemos dicho plan del agente y luego el agente en modo fast puede entrar a ejecutar dicha tarea de manera super
+11:4511 minutes, 45 secondsrápida. Y también nos da la opción de poder seleccionar los modelos. Es que claro, para realizar distintas tareas tenemos que saber seleccionar exactamente el modelo adecuado. Por
+11:5211 minutes, 52 secondsejemplo, para tareas de front end, que son interfaces visuales, usaremos de preferencia Gemini 3.1 Pro. Y para tareas de backend o lógicas complejas y
+12:0112 minutes, 1 secondavanzadas, pues usaremos o bien Cloud Set Opus 4.6. Por último, para tareas rápidas, tareas superveloces, podremos
+12:0912 minutes, 9 secondsusar el modelo de GPT. Básicamente, esas son las principales opciones que nos da este agente de antigravity en su interfaz de chat. Y para ello comenzamos con la primera interacción con nuestro
+12:1712 minutes, 17 secondsagente Antigravity. En este caso le diré que me genere un archivo Markdown que me dé la bienvenida a Google Antigravity.
+12:2312 minutes, 23 secondsEntonces escribo, por favor, générame un archivo Markdown en el cual generes un párrafo que me dé la bienvenida a este nuevo editor de código agéntico, el cual
+12:3112 minutes, 31 secondses Google Antigravity. Y claro, antes de darle a enter, tenemos que seleccionar las opciones, en primer lugar del modo de interacción. En este caso, ya que
+12:3912 minutes, 39 secondssimplemente es una tarea super rápida, le seleccionamos la opción de fast y también pues podemos cambiar el modelo para no consumir tantos tokens. Por ejemplo, el de Gemini 3 Flash va bastante bien y es super rápido.
+12:4812 minutes, 48 secondsEntonces, le damos simplemente ascendent y veremos que lo que va a hacer el agente es dentro de nuestro proyecto creará un archivo en formato markdown,
+12:5612 minutes, 56 secondsque ahora veremos cómo es este tipo de documento para poder después leer cuál es el texto que ha generado. Ahora bien, si nos damos cuenta, en la columna del
+13:0413 minutes, 4 secondseditor de código es la que se abre y nuestro agente es precisamente quien está realizando todas esas acciones de manera 100% autónoma. Ahora bien, cabe
+13:1113 minutes, 11 secondsresaltar que también en nuestro buscador de archivos, el Explorer, apareció este documento, el cual tiene nombre welcomeanti antiigravity.
+13:1913 minutes, 19 secondsMD. El punto MD es el formato del archivo, en este caso es punto markdown, ¿vale? Y este documento, de hecho, podemos también visualizarlo en su
+13:2713 minutes, 27 secondscontraparte visual, por ejemplo, dándole clic en esta parte para poder ver cómo se lee exactamente, además del código que aparece, que muchas veces tal vez nos puede ser un poco difícil de leer.
+13:3613 minutes, 36 secondsEntonces, este es el primer ejercicio que haremos, super básico para poder familiarizarnos con esta interfaz. Y de hecho, si por ejemplo más adelante en algún prompt, ya sea por ejemplo
+13:4413 minutes, 44 secondsescribirle lo siguiente, necesito que ahora agregues una nueva sección en donde me des las funcionalidades más importantes de este editor de código
+13:5213 minutes, 52 secondsagéntico. Y si yo quiero que edite este código en algún archivo o tal vez hacer referencia a algún archivo en específico, simplemente activo el y le
+14:0014 minutespuedo dar a buscar el welcomeanti antigravity.md. Es por esa razón que podemos usar en este caso las mensiones, que es precisamente lo que estamos haciendo ahora. Entonces, le damos a
+14:0814 minutes, 8 secondsenter y el agente sabrá exactamente a qué documento nos referimos y pasará a editar este documento y no a crear otro.
+14:1414 minutes, 14 secondsEstas son las bases de cómo interactuamos con nuestro agente de antigravity. Si nos damos cuenta, tenemos muchos recursos. Podemos subir imágenes, podemos hacer mención a
+14:2114 minutes, 21 secondsdocumentos específicos. Más adelante aprenderemos también a usar los workflows y también las reglas. Sabemos cómo cambiar los modos de interacción con el agente, ya sean planning o fast,
+14:2914 minutes, 29 secondsy también a usar cada modelo para cada casuística determinada, ya sea Gemini, Cloud o GPT. Ahora pasemos a aumentarle un poco más el nivel a estas primeras
+14:3714 minutes, 37 secondsbases de lo que es Google Antiigravity y cómo usarlo. Y es que podemos también hacer algunas configuraciones porque claro, el agente Antiravity muchas veces
+Chapter 11: Configuraciones Clave
+14:4414 minutes, 44 secondsva a hacer las ejecuciones sin solicitar nuestro permiso, pero nosotros podemos configurar esto exactamente. Vamos a ver cómo se hace. tenemos que dirigirnos aquí a la opción de la perquita que dice
+14:5214 minutes, 52 secondssettings y nos vamos a la opción de open Gravity User settings. Le damos a esta opción y por ejemplo en la sección de agent, que es la sección por defecto,
+15:0015 minutespodemos ver distintas tablas, en este caso, por ejemplo, para artifacts, que en unos momentos vamos a ver que es un artifact y también para la terminal. Y
+15:0715 minutes, 7 secondses que claro, podemos controlar también si es que queremos que la gente tome acción directamente en nuestro terminal o bien también en los artifacts que este
+15:1515 minutes, 15 secondsvaya creando, como pues simplemente podemos modificar aquí la opción de, por ejemplo, que siempre proceda a la acción, que siempre realice el cambio. O
+15:2415 minutes, 24 secondsbien, si queremos ser mucho más cuidadosos o tenemos en cuestión un proyecto un tanto más complejo que requiera de una supervisión mucho más cuidadosa, puedes colocar también aquí
+15:3215 minutes, 32 secondsla opción de request review para que la gente siempre antes de cambiar nuestro proyecto nos pregunte, ¿es así como debe quedar? y nosotros pues recién aprobarle
+15:4015 minutes, 40 secondso bien desaprobarlo. En este caso, como estamos comenzando, vamos a dejar ambas opciones con request review, tanto para la terminal como también para el
+15:4815 minutes, 48 secondsartifact, de forma tal que también pues sepamos exactamente cómo es que funcionan estas configuraciones. También podemos ver cuál es el uso de los modelos que tenemos en la sección de
+15:5615 minutes, 56 secondsmodels para saber cuánto nos queda de tokens de utilización de cada uno de estos modelos. Ahora bien, comencemos ahora sí con lo más importante, manos a
+16:0416 minutes, 4 secondsla hora en nuestro proyecto. Y es que vamos a comenzar en primer lugar, como les comenté, con nuestra fase número uno, la de planificación. En la etapa de planificación, nuestro objetivo
+16:1116 minutes, 11 secondsprincipal es desarrollar nuestro documento de especificación de requisitos del sistema. Ahora, para esta fase vamos a aprender tres pro tips, los
+16:1916 minutes, 19 secondscuales uso hoy en día y me va de maravilla. En primer lugar tenemos que evidentemente hacer la planificación de cuáles serán las funcionalidades de
+Chapter 12: Fase #1 — Planificación
+16:2716 minutes, 27 secondsnuestra aplicación, qué aplicación desarrollaremos en este proyecto. Para este proyecto tengo pensado desarrollar una aplicación la cual simula el funcionamiento de un Habit Tracker, en
+16:3616 minutes, 36 secondsdonde nosotros podamos introducir las entradas de cada uno de los hábitos en los cuales estemos trabajando a diario.
+16:4216 minutes, 42 secondsEntonces, para ello tenemos que saber exactamente cuáles son las funcionalidades de esta aplicación, pero claro, muy probablemente ahora mismo no lo sepamos. Entonces, ¿qué
+Chapter 13: Pro Tip #01: Claude para Mapear Funcionalidades
+16:4916 minutes, 49 secondsfuncionalidades podríamos introducirle a Google Antigravity? Es cierto, podemos utilizar el chat de la gente para comenzar a interactuar y que nos dé
+16:5616 minutes, 56 secondsideas, pero algo que personalmente hago siempre y con lo cual me va bastante bien es interactuar en este caso con algún modelo de lenguaje externo, ya sea
+17:0417 minutes, 4 secondsclot en la web o bien chat GPT y que estos me den ideas para estas funcionalidades y poder así construir nuestro primer documento, el documento
+17:1217 minutes, 12 secondsde requisitos del software. Entonces, para ello, pues nos dirigimos a cloud y aquí lo que vamos a decirle es exactamente lo mismo. Quiero desarrollar una aplicación la cual simule el
+17:2117 minutes, 21 secondsfuncionamiento de un habit tracker. Por favor, mapea cuáles son las funcionalidades principales y dame el top cinco para poder desarrollar esta aplicación. Solo necesito las ideas y
+17:3017 minutes, 30 secondsquiero que seas bastante específico con cada una de las funcionalidades. Y en este caso, cloud comienza directamente a mapear estas funcionalidades, las cuales con el detalle que nos dé cloud, pues
+17:3717 minutes, 37 secondslas podremos directamente usar a modo de texto dentro del agente de Antiravity y de esa forma también ahorramos tokens.
+17:4317 minutes, 43 secondsEste es el primer protip y como pueden ver en este caso clot nos ha dado un detalle de cada una de las cinco funcionalidades principales que le hemos pedido para esta aplicación, la cual es
+17:5017 minutes, 50 secondsun habit tracker y nos ha dado aquí el detalle completo, el cual vamos a pasar directamente a copiar, lo pegamos y claro, con este primer Protip que hemos
+17:5717 minutes, 57 secondsalcanzado básicamente pues tener el detalle de cada una de las funcionalidades de la aplicación que vamos a construir, porque claro, muchas veces si se lo narramos manualmente tal
+18:0618 minutes, 6 secondsvez nos falte algo, entonces qué mejor que usar a la IA para que también nos pueda inspirar nuevas ideas. Entonces, con eso también estamos aplicando ya por defecto el segundo protip que les tenía.
+18:1418 minutes, 14 secondsY es que tenemos que siempre dar un contexto completo. Si por ejemplo, y con esto más adelante nos daremos cuenta cuando entremos a la parte de diseño del front, que también podemos darle más
+18:2218 minutes, 22 secondscontexto a través de los screenshots, alguna imagen que le pueda dar referencia de algo, ¿vale? Entonces, siempre el contexto completo, tenemos imágenes para subir, tenemos también a
+Chapter 14: Pro Tip #02: Especificidad y Contexto Completo de Prompts
+18:3118 minutes, 31 secondsla IA que nos puede ayudar a refinar nuestros promos. Y por último, el tercer protip, y esto funciona de maravilla, siempre que estamos en la fase de planificación. Vamos a después de
+18:3818 minutes, 38 secondscolocar aquí los detalles de nuestras funcionalidades de nuestra aplicación del Javit tracker, colocarle una pregunta s simple. Vamos a decirle,
+Chapter 15: Pro Tip #03: Pide 10 Preguntas a Antigravity
+18:4618 minutes, 46 secondshazme 10 preguntas las cuales te permitan tener mayor claridad de la aplicación que quiero desarrollar y también las funcionalidades que quiero implementar y que quiero también que
+18:5418 minutes, 54 secondsestén dentro de mi documento de requisitos del software. Le hacemos estas preguntas para que la misma antes de elaborar su documento de planificación, claramente no le hemos
+19:0319 minutes, 3 secondsdado mucha información o tal vez por ahí alguna sea ambigua y la tenga dudas.
+19:0619 minutes, 6 secondsEstas dudas tenemos que reducirlas al mínimo siempre. Es por esa razón que la etapa de planificación siempre es bueno interactuar antes de pasar a construir un documento de planificación siquiera.
+19:1519 minutes, 15 secondsCon esta pregunta es más que efectiva la interacción. Le damos a sento. Y la IA lo que ha hecho ha sido generarme estas 10 preguntas categorizadas, las cuales
+19:2319 minutes, 23 secondsvoy a pasar a responder ahora. Okay, vamos a pasar a responder cada una de estas preguntas. En primer lugar, visualizo esto como una web app de una sola página. Después, tecnologías de
+19:3119 minutes, 31 secondspreferencia NextJs, Tailwin CSS y supis me queda genial. Después sobre el diseño también quiero el estilo visual, en este caso glass morphisem, que me gusta
+19:3919 minutes, 39 secondsbastante con colores vibrantes y minimalistas. Perfecto.
+19:4219 minutes, 42 secondsMicrointeracciones. En este caso también me gustaría incluir animaciones de confeti, por ejemplo, sería buenísimo cada vez que se cumpla tal vez un registro diario y demás. Sobre la
+19:4919 minutes, 49 secondspersistencia, sistema de cuentas todavía no. tipos de hábitos. En este caso, pues deben haber de ambos tipos, no solo binarios, ¿no?, sino que también binarios y hábitos cuantificables.
+19:5819 minutes, 58 secondsBastante bueno. Después, sobre las funcionalidades específicas, lógica de las rachas en este caso, deben haber días de descanso, obviamente, y pues también las rachas se rompen
+20:0520 minutes, 5 secondsestrictamente al fallar un día o bien también darle la opción de poder implementar un día comodín.
+20:0920 minutes, 9 secondsRecordatorios, notificaciones push del navegador. Claro que sí, sería bastante bueno. Exacto. En una sección de un de un icono en la parte superior tal vez de notificaciones. Después en la parte
+20:1720 minutes, 17 secondsnueve, profundidad de estadísticas. Me parece bastante bueno en este caso implementar eh una gráfica de barras simples semanales o un mapa de calor anual muy bueno. Y por último, el factor
+20:2520 minutes, 25 secondssocial es una experiencia que podemos compartir con demás personas también. De momento solo necesito que generes el documento de requisitos del sistema, no necesito nada más. Perfecto, ya he
+Chapter 16: Generación del Documento de Requisitos (SRS)
+20:3320 minutes, 33 secondsrespondido cada una de estas 10 preguntas y ahora vamos a evidentemente modificar algunos parámetros para que nuestro agente responda y también desempeñe su trabajo de manera mucho más
+20:4120 minutes, 41 secondsefectiva. Cambiamos el modo de interacción en primer lugar para hacer una interacción tipo planning y después también ya que estamos haciendo la etapa de planificación siempre es bueno usar
+20:4920 minutes, 49 secondsen este caso o bien Cloud Sonet o Cloud Opus. En este caso iré por un Cloud Opus y directamente le damos a send.
+20:5420 minutes, 54 secondsPerfecto. Y si nos damos cuenta, aquí ya comienzan a ocurrir algunas cosas superinesantes. Y es que, en primer lugar, nuestro agente ya comenzará a
+21:0121 minutes, 1 secondcrear distintos documentos dentro de nuestro proyecto. Hay algunos documentos, los cuales el agente no va a generar como código para el proyecto en
+21:0921 minutes, 9 secondssí, sino que los va a generar para nosotros, los usuarios, los orquestadores. ¿Para qué? Para que nosotros los vayamos leyendo, aprobando y demás. Por ejemplo, uno de los
+21:1621 minutes, 16 secondsdocumentos, que es precisamente uno de estos, es el de lista de tareas, que es este, el de TAS. También más adelante veremos que será un documento de plan de
+21:2321 minutes, 23 secondsimplementación o también otros documentos como por ejemplo diagramas de visualización y demás. Estos documentos que la gente nos da a nosotros para que nosotros los revisemos y aprobemos son
+21:3221 minutes, 32 secondslos que se conocen como los artifacts o artefactos en donde de hecho podemos visualizar si nos damos cuenta en el icono que está ocupando aquí el tercer
+21:3921 minutes, 39 secondslugar que es el artifacts. Si nos damos cuenta acá ya ha creado un primer artifact. Le podemos dar clic a este primer artifact y de hecho lo que ha hecho ha sido hacer una lista de tareas
+21:4721 minutes, 47 secondsde tres pasos en este caso, ¿vale? y también ahora mismo, ¿qué está generando este documento tipo Markdown para que también podamos verlo y aprobarlo más adelante? En donde claro, aquí está el documento de requisitos del software.
+21:5721 minutes, 57 secondsTenemos que evidentemente siempre leerlo de manera detallada y aprobarlo. Este documento entonces incluye todo lo que nos está indicando aquí la gente. Seis
+22:0422 minutes, 4 secondsrequisitos funcionales, los cuales han sido los que le hemos indicado a la gente. Algunos requisitos no funcionales también, evidentemente de rendimiento y demás. Arquitectura de pantallas,
+22:1322 minutes, 13 secondsbastante bueno, pero vamos a ver que esto en la fase dos vamos a mejorarlo aún más dándole contexto en base a las pantallas que estamos buscando desarrollar. Modelo de datos también lo
+22:2222 minutes, 22 secondsvamos a refinar más en la fase número dos y después priorización de desarrollo en tres fases. Pero claro, aquí lo que vamos a hacer es algo mucho más interesante y es que ahora sí pasamos a
+22:2922 minutes, 29 secondsla fase número dos, en donde comenzamos con la fase de diseño. ¿Qué tenemos que diseñar acá? Tenemos que diseñar tres puntos importantes. En primer lugar, la interfaz visual, que es lo que se conoce
+22:3722 minutes, 37 secondscomo el UX UI, que es lo que vemos visualmente. Eso también se conoce como el front. Y después tenemos que desarrollar parte del backend, que son dos puntos muy importantes, que es en
+Chapter 17: Fase #2 — Diseño: UX/UI y Arquitectura del Back-End
+22:4522 minutes, 45 secondsprimer lugar el modelo de datos, que es la estructura de datos que va a seguir nuestra base de datos, y después nuestra API en caso la necesitemos, que sería el tercer punto de esta fase dos de diseño.
+22:5522 minutes, 55 secondsEntonces, para esto vamos a comenzar con la parte del front end, en donde vamos a darle vida visual a nuestra aplicación.
+23:0123 minutes, 1 secondPara ello vamos a usar un recurso super interesante, el cual es dribble. Y en Drible, pues evidentemente podemos buscar cualquier tipo de aplicación que se nos ocurra. En este caso, yo voy a
+23:0923 minutes, 9 secondscolocar aquí un Javit tracker, por ejemplo, ahí sale un Javit tracker web.
+Chapter 18: Diseño del Front-End (usando Dribbble)
+23:1223 minutes, 12 secondsNos vendría bastante bien. Y simplemente podemos buscar entre miles de opciones y ver cuál es el que nos gusta más para hacer, digamos, entre comillas, un clon de dicha interfaz visual. En este caso,
+23:2023 minutes, 20 secondshe seleccionado esta UI y lo que haré será copiar la imagen. Vamos a copiar la imagen y nos dirigimos Antigravity para colocárselo aquí como interfaz visual.
+23:2723 minutes, 27 secondsSimplemente copiamos y pegamos el screen y pues Antigravity ya lo tendrá como contexto. Entonces, lo queremos ahora hacer algo superfácil. Vamos a indicarle en primer lugar, esta es la pantalla
+23:3523 minutes, 35 secondscual quiero implementar como aspecto visual de mi aplicación web. Ten en cuenta que también tenemos aquí las funcionalidades que hemos desarrollado en el documento de requisitos del software, la cual evidentemente también
+23:4423 minutes, 44 secondstiene que cumplir con esta misma pantalla para que tenga coherencia. Y después tenemos que también refinar cuál es el modelo de datos, porque también recordemos que nuestro agente implementó
+23:5323 minutes, 53 secondsel modelo de datos en nuestro documento de requisitos del software y también después las API si es que las necesitamos. Entonces, para ello lo que vamos a continuar aquí escribiendo en el
+24:0024 minutesPROM es, "Refina también el modelo de datos que vas a implementar en el backend, en este caso para la base de datos que usaremos en Supabase y asegúrate de que las funcionalidades que
+24:0824 minutes, 8 secondsvayas a implementar estén correctamente estructuradas en este modelo de datos junto también con el UI que acabamos de seleccionar. Como aún seguimos en la
+24:1524 minutes, 15 secondsetapa de planificación, nuestro modo de interacción sigue siendo la de planning y también nuestro modelo, el de cloud opus. Le damos a enter. Y ahora sí, una vez habiendo terminado esta
+24:2324 minutes, 23 secondsplanificación, lo que haremos será aprobar dicho plan y después comenzar ya a lo bueno, a desarrollar, a ejecutar, a construir la aplicación desde cero.
+Chapter 19: Refinamiento del Modelo de Datos y APIs
+24:3124 minutes, 31 secondsPerfecto. Ahora la gente lo que nos comenta es que ya ha realizado la actualización de nuestro documento de requisitos del software a la versión 2.0 y pues, evidentemente implementado los
+24:3924 minutes, 39 secondscambios que le hemos dicho. Como ya sabemos, estamos en la etapa de planificación hasta ahora y lo que hemos hecho simplemente ha sido ir refinando cuáles son los fundamentos que va a seguir nuestra aplicación, en este caso
+24:4724 minutes, 47 secondsun habit tracker. Entonces, siempre tenemos que revisar cada una de estas líneas que son puro lenguaje natural.
+24:5324 minutes, 53 secondsEsto es para que nosotros mismos los revisemos. Y también pues ir aprobando por ahí, tal vez ir comentando parte de este documento, ir revisando también la parte del backend, por ejemplo, ¿no?
+25:0225 minutes, 2 seconds¿Cuál es la lógica del modelo de datos que ha decidido seguir el agente. Y bueno, una vez hayamos revisado todo por completo, lo aprobamos. ¿Cómo lo aprobamos? pues directamente se lo
+25:0925 minutes, 9 secondscomentamos a la gente. Perfecto, me parece bastante bueno el plan, está bastante detallado. Por favor, procede a la ejecución y comienza con el
+25:1725 minutes, 17 secondsdesarrollo de la aplicación. Y listo, ya con esto comenzamos la fase de desarrollo, que es la fase número tres.
+Chapter 20: Revisión y Aprobación del Plan
+25:2225 minutes, 22 secondsPero claro, acá hay un punto muy importante y es que son las tecnologías que estamos usando. En este caso estamos usando para tanto el front la tecnología
+25:2925 minutes, 29 secondsde NextJS, pero la base de datos en dónde la estamos alojando. Claramente no tenemos ningún motor de base de datos instalado en nuestro proyecto. Entonces
+25:3725 minutes, 37 secondses por esa razón que en este proyecto estaremos usando Supabis, la cual es una aplicación Serverless que ha sido construida sobre el motor de base de datos de Pósters. Entonces, es como si
+25:4625 minutes, 46 secondsestuviésemos trabajando con esta base de datos. Aquí lo que cambiamos, evidentemente, es el modo de interacción con el agente. Lo cambiamos a fast y comenzamos el desarrollo de la
+25:5425 minutes, 54 secondsaplicación. En esta oportunidad, para distinguir de manera bastante segmentada tanto el front de la aplicación, lo que haré en primer lugar será decirle lo siguiente. Por favor, comienza
+26:0326 minutes, 3 secondsdesarrollando tan solo la parte del front end de la aplicación. Y en este caso, pues usaré el modelo de Gemini 3.1 Pro, así que directamente le doy a send
+26:1026 minutes, 10 secondsy comienza la ejecución. Seguidamente, nuestra gente lo que hará será comenzar con el desarrollo front end, que básicamente son las distintas pantallas visuales de nuestra aplicación. Y es
+26:1926 minutes, 19 secondsprecisamente estos permisos los cuales tenemos que darle a la gente de manera manual para que ejecute sobre nuestra terminal. Entonces, ya que nosotros antes hemos configurado que siempre nos
+26:2626 minutes, 26 secondspregunte, le daremos clic a run manualmente. Listo Ahora, mientras que la gente va desarrollando la parte del frontend de nuestra aplicación, iremos aprendiendo nosotros algunos conceptos
+26:3526 minutes, 35 secondstambién superinesantes. Y es que si nos dirigimos a la parte de los tres puntos de opciones adicionales, nos daremos cuenta en este caso que está la opción de customizations. En customizations
+Chapter 21: Reglas Personalizadas (Rules)
+26:4326 minutes, 43 secondstenemos dos secciones, tanto reglas como workflows. Hay que comprender exactamente cuáles son las diferencias entre cada una de estas. Y es que claro, nosotros podemos crear tanto reglas como
+26:5226 minutes, 52 secondsworkflows que apliquen ya sea para todo nuestro editor de código de Antigravity o bien para un proyecto en específico.
+26:5726 minutes, 57 secondsPor ejemplo, si quisiéramos crear una regla cual aplica tan solo a este proyecto, pues la crearíamos según el tipo de workspace. Esta sería una regla de tipo workspace. ¿Qué pasa si queremos
+27:0527 minutes, 5 secondscrear una regla global para todos los proyectos que tengamos en Antigravity?
+27:0927 minutes, 9 secondsSería una regla de tipo global. Esto mismo aplica también para creación de workflows. Podemos crear workflows globales o bien workflows de workspace.
+27:1627 minutes, 16 seconds¿Cuál es la diferencia entre cada uno de estos? Y es que reglas, por un lado, tiene que ver con instrucciones pasivas que recibe nuestro agente de
+27:2327 minutes, 23 secondsAntigravity. Es como si quieren verlo así, instrucciones del sistema que tiene Antigravity. Dependiendo, evidentemente, si es el tipo global o si es el tipo workspace, estas instrucciones del
+27:3227 minutes, 32 secondssistema se aplicarán a un proyecto o a todos. Y nosotros no tenemos que invocar absolutamente nada para aplicar una regla. Es una instrucción pasiva, como
+27:3927 minutes, 39 secondssi fuese un system prompt. Por ejemplo, si en este caso queremos usar una paleta de colores exacta para nuestro proyecto, podríamos crear una regla que pues le diga eso a nuestro agente. Crearíamos
+27:4727 minutes, 47 secondsuna regla de tipo workspace para que aplique simplemente a nuestro proyecto.
+27:5027 minutes, 50 secondsY, por ejemplo, podríamos colocar code style guide, le damos a enter y pues directamente se nos abre esta regla dentro de nuestro proyecto en la dirección de Dot agent rules. Se ha
+27:5927 minutes, 59 secondsabierto aquí esta regla que estamos creando que solo aplica para nuestro proyecto y directamente lo que tendríamos que hacer es comenzar aquí a narrar cuál es la regla, ¿no? Por ejemplo, vamos a colocar lo siguiente.
+28:0728 minutes, 7 secondsnecesito que para este proyecto apliques colores, una paleta de colores bastante clara, tal vez colores pasteles y también el diseño del front sea bastante
+28:1428 minutes, 14 secondsminimalista en cuanto a los componentes, iconos, y demás efectos que puedas agregar. Entonces, tenemos aquí el contenido y simplemente lo guardamos con
+28:2228 minutes, 22 secondsun control S. ¿Vale? Ahora bien, de la misma manera también funcionan los workflows, aunque los workflows, a diferencia de las reglas son, como su mismo nombre lo dice, comandos, entonces
+28:3028 minutes, 30 secondstenemos que activar estos comandos. Pero claro, son como pequeñas plantillas de comandos que vamos a utilizar de manera repetitiva a lo largo de nuestro workflow. Por ejemplo, tal vez si
+Chapter 22: Custom Workflows
+28:3828 minutes, 38 secondsqueremos hacer un testing después de la implementación de alguna funcionalidad en nuestro proyecto, podríamos crear un workflow que sea precisamente el de testing. Y cada vez que queramos usarlo,
+28:4628 minutes, 46 secondsevidentemente, lo que tendríamos que hacer es tendríamos que venir aquí al chat de Google Antigravity y con el comando de @ poder aquí activar este workflow. Por ejemplo, vamos a crear aquí un nuevo workflow. Vamos a colocar
+28:5528 minutes, 55 secondsaquí customization y en workflows nos dirigimos a workspace. Vamos a crear, por ejemplo, new feature testing. Y ahora tenemos que completar dos campos, el de descripción y el de contenido, que
+29:0329 minutes, 3 secondses en detalle de este workflow. ¿Qué es lo que tiene que hacer? ¿Cuáles son los pasos a seguir? Básicamente es como si fuese una pequeña plantilla o un proceso estandarizado el cual podemos activar de
+29:1129 minutes, 11 secondsmanera repetida y también cada vez que lo necesitemos de manera activa.
+29:1429 minutes, 14 secondsEntonces, aquí vamos a colocar la descripción. Este workflow se ocupa de hacer el testing una vez se haya incorporado una nueva funcionalidad a la lógica del negocio. Y ya abajo en la
+29:2229 minutes, 22 secondssección de contenido, pues colocaríamos el detalle de los pasos que debe seguir.
+29:2529 minutes, 25 secondsPor ejemplo, si hay algún framework que vamos a usar. Es exactamente es el mismo que colocaríamos. Ahora bien, guardamos los cambios y, por ejemplo, ¿qué pasa si nosotros queremos activar este workflow?
+29:3429 minutes, 34 secondsSimplemente nos iríamos aquí al @ y por ejemplo después de haber implementado una nueva funcionalidad podríamos activar este comando, este workflow.
+29:4129 minutes, 41 secondsPodemos buscar acá directamente la opción de new feature MD que es el de workflow. Le damos a enter y esto va a comenzar a ejecutar cada uno de los pasos que le hayamos colocado aquí en
+29:4829 minutes, 48 secondsnuestra sección de contenido, siguiendo el framework, siguiendo las buenas prácticas de desarrollo que hayamos especificado, ¿vale? A diferencia de las reglas, las cuales se aplican siempre a
+Chapter 23: Artefactos
+29:5729 minutes, 57 secondstodos los promps que nosotros enviemos, como si fuese una instrucción del sistema. Perfecto. Justo ahora que terminábamos de aprender estos dos nuevos conceptos de reglas y workflows,
+30:0530 minutes, 5 secondsel agente Antigravity terminó de desarrollar e implementar el front. Entonces, tenemos que pasar a probarlo.
+30:1030 minutes, 10 secondsEn este caso nos indica lo siguiente. Ya hice el despliegue local del archivo.
+Chapter 24: Fase #3 — Desarrollo Front-End
+30:1330 minutes, 13 secondsEntonces, simplemente le damos clic a local host y en este caso se nos abrirá la vista de nuestra pantalla de la aplicación. En este caso tenemos lo siguiente. Si nos damos cuenta, es una
+30:2030 minutes, 20 secondsaplicación s super interesante porque tiene una vista bastante buena. Y claro, esta vista no es que la hayamos obtenido porque le hayamos dicho a la gente, oye,
+30:2930 minutes, 29 secondsgente, quiere una pantalla superbonita y que tenga tantas funcionalidades como quiera, no hemos sido genéricos en esto.
+30:3430 minutes, 34 secondsHemos sido superespecíficos, le hemos dado contexto completo y estos dos componentes son la clave. Uno, ser super específicos en los prompts que habíamos generado. Para ello nos podemos ayudar,
+30:4230 minutes, 42 secondscomo habíamos visto, de Ias externas, por ejemplo, nos hemos ayudado de cloud.
+30:4630 minutes, 46 secondsPodríamos también hacerlo con chat GPT o Gemini, con cualquier modelo de lenguaje de su preferencia y después le hemos dado contexto completo. ¿Cómo lo hemos hecho? pues dándole la pantalla exacta
+30:5430 minutes, 54 secondsde la que queremos replicar dicha pantalla. Entonces, es por esa razón que hemos entrado aquí a Drible. Pero claro, podríamos haber entrado también a otras plataformas que nos den distintas UI.
+31:0231 minutes, 2 secondsPor ejemplo, puede ser Shopify, Woocommerce, WordPress. Tienen miles de alternativas para poder clonar estas pantallas o inspirar sus ideas y ser
+31:0931 minutes, 9 secondssiempre completos en el prompt que le vayamos a dar a la IA, porque con la IA tenemos que ser super específicos y darle siempre al contexto completo. Es por esa razón que nuestro resultado ha
+31:1731 minutes, 17 secondssido bastante óptimo. Tenemos una pantalla bastante interesante, la cual tiene un dashboard principal de los hábitos. Por ejemplo, aquí también tiene un calendario. Evidentemente tendríamos que ya ahora mismo comenzar con la
+31:2431 minutes, 24 secondsimplementación del backend, que esta es la parte más complicada entre comillas, pero veremos que será muchísimo más simple. Por ejemplo, tenemos también la sección de goals, ¿vale? La sección de
+31:3231 minutes, 32 secondsanalíticas, la sección de historia, tips y notificaciones. Entonces, vamos a ver cada una de estas. De hecho, también acabamos a ver si podemos marcarla. De momento no podemos hacerlo. Y
+31:3931 minutes, 39 secondsprecisamente para eso es que vamos a comenzar ahora con la parte del backend.
+31:4231 minutes, 42 secondsOjo que la parte del backhend vamos a implementar una base de datos dentro de suabase y para ello tendremos que aprender un nuevo concepto que es el de MCP servers. Y claro, ya tenemos también
+Chapter 25: Qué es MCP (Model Context Protocol)
+31:5131 minutes, 51 secondsnuestro documento de planificación en donde está especificado el backend, el modelo de datos, la lógica y también las tecnologías que vamos a usar, la cual es este documento, el documento de
+31:5931 minutes, 59 secondsrequisitos del software, ¿vale? Aquí tenemos absolutamente todo y esta ha sido la primera, el primer activo que hemos desarrollado en las fases de planificación y diseño. Entonces, ahora
+32:0732 minutes, 7 secondsmismo lo que tenemos que hacer es introducir el concepto de MCP Server.
+32:1032 minutes, 10 seconds¿Por qué? porque tenemos ahora mismo que conectarnos a una base de datos en la nube para acelerar este proceso de implementación del backend. no vamos a implementar una base de datos de manera manual, como por ejemplo, tendríamos que
+32:1832 minutes, 18 secondshacerlo con Mysequel o con cualquier otra base de datos que esté dentro de nuestro servidor o dentro de nuestro disco local, ¿no? Sino que más bien lo que vamos a hacer es que el mismo agente se ocupe de crearnos todas las tablas,
+32:2732 minutes, 27 secondshacer también las correcciones si es que es necesario más adelante y que él se ocupe de todo el trabajo difícil, por así decirlo. Pero claro, para ello tenemos que en primer lugar romper esta
+32:3432 minutes, 34 secondslimitación de Antigravity y que en general tienen todas las todas las aplicaciones de inteligencia artificial para conectarse con herramientas externas. Y es que claro, para hacerlo tenemos que usar el MCP Server de
+32:4332 minutes, 43 secondsSupabase. Pero antes, ¿qué es un MCP Server? Un MCP Server o Model Contex Protocol es el estándar que nos permite conectar nuestros modelos de inteligencia artificial o bien
+32:5232 minutes, 52 secondsaplicaciones potenciadas por estas con herramientas externas, por ejemplo, como haremos en este proyecto con Supace o también con JithHop. Y una forma muy simple de entender que este MCP es con
+32:5932 minutes, 59 secondsla analogía de los puertos USB tipo C, los cuales sin importar la marca ni el dispositivo que estemos usando, podemos conectarlos para poder cargar nuestra batería de los dispositivos. Entonces es
+33:0833 minutes, 8 secondsbásicamente la misma idea. Nosotros a través de nuestras aplicaciones, en este caso de nuestro Jav Tracker, nos conectaremos al MCP de una herramienta, la cual vayamos a usar. En este caso nos
+33:1633 minutes, 16 secondsconectaremos al MCP de Suabase porque queremos usar la herramienta de Supase.
+33:1933 minutes, 19 secondsY es esa básicamente la idea. Esto podríamos replicarlo con cualquier otra herramienta. Más adelante vamos a hacerlo también con el MCP server de GitHub. Para ello, entonces, nos dirigimos a la sección de los tres
+33:2833 minutes, 28 secondspuntos, opciones adicionales y abajo de customization, que es una sección que acabamos de estudiar ahora mismo, tenemos la opción de MCP servers. Le damos clic acá y, por ejemplo, aquí
+33:3633 minutes, 36 secondspodemos buscar dentro de toda la gama de opciones de MCP Servers que tiene disponible antigravity la herramienta que queremos utilizar, la cual en este caso es Supabase. Seleccionamos entonces
+Chapter 26: Conexión a Supabase MCP Server
+33:4433 minutes, 44 secondsSupabase y lo primero que tendremos que hacer es instalar este MCP server de Supase para poder hacer la conexión con esta herramienta. Para ello, entonces
+33:5133 minutes, 51 secondsnos dirigimos al botón de instalar y nos va a pedir en este caso un Supace Accessen, el cual podremos encontrar en la siguiente dirección. Primero tenemos que crearnos una cuenta dentro de
+33:5933 minutes, 59 secondsSupase. Una vez hayamos creado una cuenta dentro de Supase, tenemos que crear nuestra primera organización dentro de Supase. Dentro de esta organización podremos crear distintos
+34:0734 minutes, 7 secondsproyectos. Son estos proyectos los cuales vamos a vincular a través del access token de Supabase a nuestro Antigravity. Entonces, una vez hayamos creado un proyecto, nos dirigimos
+34:1634 minutes, 16 secondsexactamente la misma ruta que nos redirige el Supace Access token de Antigravity. Y aquí directamente nos vamos a generar un nuevo token clásico.
+34:2334 minutes, 23 secondsEntonces le damos un nombre, por ejemplo, vamos a colocar Habit tracker y le colocamos la fecha de expiración. En este caso vamos a usar never. Le damos a generate token y copiamos el token. Le
+34:3134 minutes, 31 secondsdamos a copy, pegamos el token, le damos a save. Perfecto, ya estamos conectados al MCP server de Supabase. Ahora, si nos damos cuenta en el proyecto que habíamos creado dentro de Supase, en este caso mi
+34:3934 minutes, 39 secondsproyecto tiene nombre Javit tracker, podemos irnos a la sección de table editor y nos vamos a dar cuenta que está vacío. ¿Qué va a hacer ahora a continuación el agente? A medida que vaya implementando el backend, el modelo
+34:4834 minutes, 48 secondsde datos. pues va a ir el mismo tomando acción, va a ir creando tablas, dentro de las tablas va a ir configurando los campos, distintos tipos de datos que
+34:5534 minutes, 55 secondsvamos a usar y que van a fluir a lo largo de todo este modelo de datos. Él se va a ocupar absolutamente de todo, simplemente nosotros nos ocuparemos de aprobar los cambios y de, claro, también
+Chapter 27: Fase #3 — Desarrollo Back-End
+35:0335 minutes, 3 secondsver en tiempo real qué tan bien estructurados están estas tablas y demás. Entonces, es eso precisamente lo que vamos a ver ahora a continuación en la fase de desarrollo del backend y para
+35:1135 minutes, 11 secondsello directamente le damos el go a nuestro agente de antigravity para que comience con esta fase. Perfecto, comienza con la fase del desarrollo del backend y también ten en cuenta que ya
+35:1835 minutes, 18 secondsestás conectado a su base para que tú mismo seas quien genera aquí las tablas y todo el modelo de datos que hemos generado dentro de nuestro documento de planificación. Perfecto. Pero no nos
+35:2635 minutes, 26 secondsolvidemos antes de comenzar con esta fase del backend que tenemos que seleccionar el modelo adecuado, el cual sería Cloud Opus 4.6. Le damos clic ascendent y comenzamos esta fase del
+35:3435 minutes, 34 secondsbackend. Ahora bien, a medida que va avanzando nuestro agente en el desarrollo del backend, vamos a ir presentando una de las funcionalidades más avanzadas y también en donde
+35:4235 minutes, 42 secondsrealmente yace toda la magia de Antigravity y es el Open Agent Manager.
+35:4635 minutes, 46 secondsSi nos damos cuenta, aquí en el Open Agent Manager es el dashboard de orquestación de no solamente la gente que está ejecutando ahora mismo nuestro proyecto en el cual está desarrollando
+35:5535 minutes, 55 secondsel backend, sino también de múltiples agentes en donde podemos ir desarrollando nuevas ideas o también nuevas funcionalidades y todo esto en simultáneo. Hacemos entonces estudiar un
+Chapter 28: Open Agent Manager: Múltiples Agentes en Simultáneo
+36:0336 minutes, 3 secondspoco este workspace del Open Agent Manager. Por ejemplo, a la izquierda tenemos aquí los workspaces o los proyectos en los cuales hayamos estado trabajando. En este caso, pues
+36:1036 minutes, 10 secondsevidentemente salen varios proyectos en los cuales he estado, pero claramente si este es nuestro primer proyecto, solamente tendremos en la vista el proyecto de Antigravity o el nombre que le hayas colocado tú. Ahora bien, ¿cómo
+36:1836 minutes, 18 secondsdesplegar más agentes que trabajen en simultáneo, además de la gente que ya está trabajando en el backend de nuestra aplicación para poder aprovechar el tiempo y o también ir avanzando
+36:2636 minutes, 26 secondsdistintas funcionalidades de la aplicación o hacer distintos research?
+36:2936 minutes, 29 secondsSimplemente nos dirigimos al workspace en el que estamos activos y le damos a new conversation. Y por ejemplo, tenemos aquí una nueva conversación al cual le puedo mandar hacer distintas tareas. Por ejemplo, vamos a ir con una nueva idea.
+36:3736 minutes, 37 secondsPor favor, necesito que me ayudes a ver qué nuevas características o funcionalidades le podría implementar a esta aplicación de mi habit tracker. Ten en cuenta que ya tenemos ahí nuestro
+36:4636 minutes, 46 secondsdocumento de especificación de requisitos del sistema y quiero que me des por lo menos cinco nuevas funcionalidades, las cuales consideras que podrían ser un éxito rotundo para
+36:5336 minutes, 53 secondsesta aplicación. Le damos a enter en este caso y nuevamente, ¿no? Aquí tenemos que cambiar para planning. ¿Por qué? Okay, estamos precisamente planificando, no vamos a implementar nada, le damos a y si nos damos cuenta,
+37:0137 minutes, 1 secondahora ya tenemos dos agentes trabajando en esto. De la misma forma podríamos, por ejemplo, haber trabajado la parte del back y la parte del front de forma tal que vayamos avanzando mucho más rápido. Ya sabemos entonces trabajar con
+37:1037 minutes, 10 secondsmúltiples agentes dentro de un mismo proyecto, ¿vale? Si nos damos cuenta, son ambos agentes los cuales están trabajando ahora mismo. Este me está pidiendo una confirmación, este otro me
+37:1837 minutes, 18 secondsestá trabajando todavía en la parte de las ideas y claro, tenemos ahora mismo a múltiples agentes trabajando en nuestro mismo proyecto de Google Antigravity en
+37:2637 minutes, 26 secondssimultáneo. Ahora bien, acá hay algo muy importante que destacar y es que claramente nosotros aquí estamos trabajando en el workspace del proyecto.
+Chapter 29: Playground: Tu Espacio de Experimentos
+37:3137 minutes, 31 seconds¿Qué pasa si no estamos seguros de alguna implementación de alguna funcionalidad en la aplicación o si por ahí no estamos del todo certeros con alguna idea? Después podemos también
+37:3937 minutes, 39 secondshacer exactamente lo mismo, desplegar múltiples agentes, pero en el espacio de pruebas, el cual se conoce como playout.
+37:4537 minutes, 45 secondsBásicamente la misma idea, abrimos un nuevo chat y comenzamos directamente a mandar todos los agentes. Pero claro, esos agentes no van a poder tomar acción dentro de nuestros proyectos, es decir,
+37:5237 minutes, 52 secondsno van a poder editar ningún archivo dentro del mismo. Esa es la gran diferencia entre la sección de playgrounds y la sección de workspaces, que es donde estamos trabajando ahora mismo. Y exactamente, si nos damos
+38:0038 minutescuenta, mientras nuestro agente que está desarrollando el backend sigue trabajando hasta ahora, este otro agente ha podido ahora mismo desarrollar estas cinco nuevas funcionalidades o mejor
+38:0838 minutes, 8 secondsdicho, no desarrollarlas, pero sí aterrizarlas y darnos el detalle completo, que es exactamente este el resultado. Nuevamente esto me da espacio para destacar el cambio de mentalidad
+38:1638 minutes, 16 secondsque tenemos que tener ahora mismo con este tipo de herramientas, que claro, no es un editor de código tradicional, sino que es un editor de código agéntico y que también nos permite desplegar
+38:2438 minutes, 24 secondsmúltiples agentes en simultáneo y trabajar de esta manera sereficiente y también efectivamente en donde ya no somos más quienes programan, sino más
+38:3138 minutes, 31 secondsbien quienes orquestan a los programadores, en este caso los agentes.
+38:3438 minutes, 34 secondsEntonces vamos a dirigirnos al editor de código. Nos dirigimos aquí al Open Editor y pues precisamente aquí tenemos la vista de nuestro editor de código, ¿no? Y vamos a esperar que termine
+38:4238 minutes, 42 secondsnuestro desarrollo del backend. Cabe destacar que a lo largo del desarrollo del backend, si nos damos cuenta y somos bastante observadores con las distintas acciones que está realizando nuestro agente antigravity, nos daremos cuenta
+38:5038 minutes, 50 secondsque en varias ocasiones está invocando al MCP Tool, en este caso de Supase. Es decir, ya está tomando acción dentro de la herramienta de Supase. Entonces, si nos dirigimos en este caso a Suabase,
+38:5938 minutes, 59 secondsnos haremos dar cuenta que también ya está generando las nuevas tablas y nosotros absolutamente no hemos tenido que hacer absolutamente nada. ¿Okay?
+39:0439 minutes, 4 secondsTenemos aquí las con los campos y demás datos que va implementando. Y de hecho también otro punto muy importante que se me está escapando, en caso el agente pueda percibir que se ha equivocado en
+39:1339 minutes, 13 secondsalgo, también se puede autocorregir, puede tomar acción de corrección y asimismo entrar en un bucle de retroalimentación. Eso es superinesante también. De hecho, estoy seguro que ya
+39:2039 minutes, 20 secondsse darán cuenta a medida que vayan entrando a usar esta herramienta. Y claro, también les voy a pasar esto que me acaba de pasar a mí. ¿Qué pasa cuando se ha excedido en las cuotas de un
+39:2839 minutes, 28 secondsmodelo? Pues simplemente lo que hacemos es lo siguiente. Venimos al modelo, en este caso vamos a cambiarlo a Gemini 3.1 porque no tenemos créditos ya en nuestro modelo de clutch y simplemente le
+39:3639 minutes, 36 secondsescribimos continúa con la tarea, se lo mandamos y así continuamos trabajando.
+39:4039 minutes, 40 secondsPerfecto, terminó con la tarea del desarrollo del backend y ahora también ya tenemos el front. Si nos damos cuenta, aquí mismo la gente nos confirma, ya hemos terminado con la base de datos, también hemos terminado con la
+39:4739 minutes, 47 secondscapa de servicios y con la UI dinámica, que sería el dashboard en este caso. Y claro, nos da el link con el cual podemos comprobar dichas mejoras.
+39:5439 minutes, 54 secondsEntonces, ahora sí tenemos aquí nuestra aplicación. Si nos damos cuenta, pues hay aquí distintos hábitos. Por ejemplo, queremos agregar uno nuevo. Le damos clic a ad new y, por ejemplo, le damos a
+40:0140 minutes, 1 secondleer 30 minutos. El icono, digamos que queremos cambiarlo tal vez de lectura un libro. El tipo, en este caso, como son 30 minutos, quiero que sea cuantificable
+40:0840 minutes, 8 secondsy quiero que sea tal vez eh 30 minutos exactos, ¿okay? 30 unidades minutos.
+Chapter 30: Revisión de la App Completa (Front-End + Back-End)
+40:1340 minutes, 13 secondsAquí en la frecuencia quiero que sea cinco veces por semana y le damos a la opción de create habit. Entonces, se crea el hábito y si nos damos cuenta, la aplicación lo ha podido implementar de
+40:2040 minutes, 20 secondsmanera super rápida. Ahora bien, ¿qué pasa si le damos a que hemos cumplido este hábito?
+40:2640 minutes, 26 secondsPrecisamente aquí sale un efecto de confetti, ¿vale? Y si nos damos cuenta en la sección de Today's Progress también el número se incrementó al 100%
+40:3340 minutes, 33 secondsporque claramente tenemos los cuatro de los cuatro hábitos completados. Hay ciertos puntos que tenemos que mejorar.
+40:3840 minutes, 38 secondsEvidentemente esto ya es cuestión de refinarlo con prompts iterando. No tengo esta este componente y quiero mejorarlo porque tal vez no está desempeñando su
+40:4540 minutes, 45 secondsfunción específica. Por ejemplo, aquí al momento de llegar a 100, evidentemente el gráfico de anillo pues debería llegar al 100% en su totalidad. Entonces, por ahí tal vez no haya un vínculo entre el
+40:5440 minutes, 54 secondsporcentaje y el efecto de dicho gráfico, pero claramente pues tenemos para un primer onhot aplicación bastante interesante. Por ejemplo, aquí también
+41:0141 minutes, 1 secondpodríamos ver las vistas de Monthly o Jarly. Y claramente tendríamos que también verificar que todos estos datos estén bastante bien implementados en la base de datos para que todo sea
+41:0941 minutes, 9 secondsdinámico, pero para una primera interacción pienso que está bastante bien. Claramente eso también está implementado en nuestro backend, es decir, en nuestra base de datos de Supase, que es de hecho esta misma base
+41:1841 minutes, 18 secondsde datos de la cual se nutre nuestra aplicación y que también le permiten ser a esta aplicación una aplicación con datos persistentes. ¿Por qué? Porque yo al momento de actualizar esta página,
+41:2641 minutes, 26 secondsevidentemente, ya que nuestra aplicación está conectada a una base de datos dedicada, no se van a perder los datos.
+41:3241 minutes, 32 secondsLos datos van a ser persistentes. Es como si yo me hubiese creado una cuenta dentro de esta aplicación y esta aplicación tenga todos los datos de mis hábitos guardados en su historial
+41:4041 minutes, 40 secondspersistente. Ahora bien, nos falta el último punto y es que de nada nos sirve tener esta aplicación tan solo en nuestro disco local. Tal vez yo quiero que otras personas lo usen, entonces tenemos que desplegar esta aplicación.
+41:4841 minutes, 48 seconds¿Cómo lo podríamos hacer? Es bastante sencillo también, pero antes vamos a ver una funcionalidad también bastante interesante de antigravity. Y es que claro, en esta ocasión lo que yo he
+41:5641 minutes, 56 secondshecho ahora mismo es directamente hacer el testing manual. de manera manual estaba haciendo el testing para ver si las funcionalidades estaban realmente
+Chapter 31: Fase #4 — Testing (usando Browser Agent)
+42:0342 minutes, 3 secondscumpliendo con su objetivo. Pero claro, eso tampoco tenemos que hacerlo nosotros manualmente. De hecho, podríamos indicarle a la gente que lo realice el mismo. El agente va a tomar control de
+42:1142 minutes, 11 secondsnuestro navegador y va a abrir la aplicación y va a comenzar a testearla, que es de hecho lo que le vamos a pedir ahora mismo para que lo haga directamente, por ejemplo, testeando alguna funcionalidad. Vamos a decir lo
+42:1842 minutes, 18 secondssiguiente. Necesito que con el Agent Browseres la funcionalidad de crear un nuevo hábito y que también al momento de refrescar la página veas que la data no
+42:2642 minutes, 26 secondsse ha perdido porque estamos conectados a una base de datos persistente.
+42:2942 minutes, 29 secondsPerfecto. Ya que vamos a ejecutar una acción, directamente cambiamos al modo fast. Y en este caso vamos a usar el de Gemini porque no nos quedan más tokens en el otro modelo. Así que le damos a sent y esta funcionalidad es la que se
+42:3742 minutes, 37 secondsconoce como agent browser. El agente de Antigravity va a tomar el control de nuestro navegador, en este caso el de Chrome o el de Brace, cualquiera que estés usando, y va a comenzar a testear
+42:4542 minutes, 45 secondsde acuerdo a las indicaciones que le hayas dado. O bien, hay veces en las cuales también el misma gente al momento de corregirse hace el testeo, se da cuenta de que está pasando o que no está
+42:5242 minutes, 52 secondsexistiendo y lo corrige, ¿vale? No se tiene que llamar explícitamente siempre.
+42:5542 minutes, 55 secondsA veces el mismo agente antigravity manda a este subagente Agent Browser para hacer esta acción. Y precisamente es lo que está pasando ahora. El agente está abriendo mi navegador de Google. Yo
+43:0443 minutes, 4 secondsno estoy haciendo absolutamente nada. Va a entrar a dicha aplicación. Vamos a instalar unos cuantos segundos.
+43:0843 minutes, 8 secondsPerfecto, ya ingresó a nuestra aplicación y ahora mismo lo que va a realizar es va a hacer el testeo de si la funcionalidad de crear un nuevo hábito está realizándose de manera
+43:1643 minutes, 16 secondscorrecta y si no hay ningún error en el proceso. Perfecto. Y le coloca aquí el icono de M y directamente pasa a crear dicho hábito, el de meditar 10 minutos en este caso. Vamos a ver si con esto ya
+43:2443 minutes, 24 secondsha finalizado la interacción. De hecho, ¿cómo sabemos si es que ya ha finalizado o no? Si nos damos cuenta, la pantalla de esta aplicación está como que en un intenso azul, ¿cierto? Cuando termina de
+43:3243 minutes, 32 secondshacer ese brillo, pues simplemente ahí terminó. Y si nos damos cuenta, es precisamente lo que ha pasado ahorita.
+43:3643 minutes, 36 seconds¿Qué ha pasado? lo ha actualizado y la data sigue de manera persistente, nada ha cambiado. ¿Okay? Entonces, ya en base a esto podemos darnos cuenta de realmente el poder de este editor de
+43:4443 minutes, 44 secondscódigo agéntico antigravity, no solamente desplegando múltiples agentes en simultáneo, sino que también haciendo el testeo él mismo. Y claro, todo esto
+43:5243 minutes, 52 secondsdesde nuestra nueva filosofía, nuestra nueva mentalidad. Y es que nosotros ya no tenemos que programar, pero sí saber los fundamentos. Siempre es importante saber los fundamentos. Y es por esa
+43:5943 minutes, 59 secondsrazón que en este canal voy a compartirte todo lo que necesitas saber para poder dominar este tipo de herramientas. Así que si te interesa este contenido, no dudes en suscribirte, dejarme un buen like, porque me ayudas
+44:0844 minutes, 8 secondsmuchísimo a seguir trayendo contenido de valor como este y también algo que valoraría muchísimo y es tu feedback acerca del contenido, porque me gustaría bastante que me dejes tu opinión y que me digas en qué mejorar, ¿vale?
+44:1744 minutes, 17 secondsEntonces, ya con esto vamos viendo que el agente pues sigue haciendo el testeo.
+44:2044 minutes, 20 secondsDe hecho, nosotros también podemos manualmente hacer que ya acabe porque claramente también nos consume tokens.
+44:2444 minutes, 24 secondsEn este caso vamos a dejar que continúe, ¿vale? Vamos a dejar que continúe con ese testeo. Perfecto. Y una vez el agent browser termina de tomar el control de nuestro navegador, pues podemos ver que
+44:3244 minutes, 32 secondstambién está preparando ya la respuesta final dentro de nuestro editor de código. Perfecto. Y nos escribe la respuesta final, cuáles han sido los hallazgos que él ha tenido y también de haber sido necesario y de haber tenido
+44:4144 minutes, 41 secondsque corregir algo, pues evidentemente lo hubiera hecho. Muy bien. Entonces, cabe resaltar algo muy importante y es que nosotros no solamente podemos dejar comentarios en los artifacts de texto que la gente va creando para nosotros.
+44:5044 minutes, 50 secondsPor ejemplo, si yo aquí quisiera explayarme un poco más, le puedo dejar un comentario, colocar acá, sé más detallado con este backlock de tareas y le dejo el comentario. Pero también podemos hacer lo siguiente. Podemos
+Chapter 32: Power Tip: Comentarios sobre Capturas de Pantalla
+44:5844 minutes, 58 secondscomentar sobre imágenes, ¿cómo así? Por ejemplo, en este caso, al momento en el que el Agent Browser comenzó a navegar sobre mi aplicación, podemos también acá, por ejemplo, aumentar una nueva
+45:0645 minutes, 6 secondssección, digamos, ¿no? Por ejemplo, voy a colocar aquí esta parte de la sección que quiero agregar y voy a agregar un comentario. Vamos a colocar acá, "Agrega una sección de cursos de hábitos, por
+45:1445 minutes, 14 secondsejemplo, y directamente le añadiríamos el comentario dentro de esa sección para que posteriormente en el desarrollo pues este agente pueda tomar como input dicho
+45:2145 minutes, 21 secondscomentario y también implementar lo que le ordenes." Ese es un power tip superinesante. Y ahora sí pasamos con lo más importante. Y estoy seguro que a lo que has venido, el despliegue de nuestra
+45:2945 minutes, 29 secondsaplicación en la web. Y es que claro, hasta el momento nuestra aplicación ha estado siempre en local host, es decir, no está publicada en internet. Nadie más puede acceder a esta aplicación. ¿Cómo
+Chapter 33: Fase #5 — Despliegue en Producción
+45:3645 minutes, 36 secondspodemos hacer el desplay de manera sers sencilla? Y para esto tenemos que usar dos herramientas superinesantes. Estas herramientas son JithHop, tenemos que tener una cuenta creada dentro de GitHop
+45:4445 minutes, 44 secondsy también Versel. También tenemos que tener una cuenta creada dentro de Versel. Entonces, en primer lugar, ¿qué tenemos que hacer? Tenemos que tener la capacidad de que nuestro agente se
+45:5245 minutes, 52 secondsconecte a Jithub y realice ciertas acciones para que en este caso, haga el push de este proyecto directamente a la nube de GitHub, de forma tal que en GitHub pueda estar alojada esta
+46:0046 minutesaplicación y de Bersel simplemente jalar los datos de dicho repositorio.
+Chapter 34: Conexión con GitHub MCP Server
+46:0446 minutes, 4 secondsEntonces, para ello tenemos que conectarnos, evidentemente, al MCP server de GitHub. Nuevamente tres puntos MCP Servers, buscamos GitHop, le damos click y aquí hay un punto muy importante
+46:1146 minutes, 11 secondsy es que además del access token que vamos a utilizar para conectarnos a nuestra cuenta de gitubado Docker Desktop. Así que para ello nos
+46:1846 minutes, 18 secondsdirigimos a Docker Desktop, simplemente tenemos que buscarlo en el navegador.
+46:2146 minutes, 21 secondsIgualmente todos los recursos lo van a tener abajo en la descripción y en la caja de comentarios. Entonces ya estando en Docker Desktop, tenemos que seleccionar el descargable en función
+46:2946 minutes, 29 secondsdel sistema operativo que estemos utilizando. En este caso, yo utilizaré el de Windows. Y una vez hayamos descargado Docker Desktop, que en este caso yo ya lo tengo, pues directamente tienen que inicializarlo, ¿vale? En este
+46:3646 minutes, 36 secondscaso lo inicializamos y una vez inicializado, ahora sí podemos volver a la pantalla de Antigravity y vamos a recoger cuál es nuestro GitHub token. En este caso tenemos que extraer este dato
+46:4546 minutes, 45 secondsdirectamente de nuestra cuenta de GitHop. nos dirigimos a nuestro perfil en la sección de settings. Tenemos que ir la sección de developers, que es la parte de abajo, developer settings. En
+46:5346 minutes, 53 secondsdeveloper settings vamos a personal access tokens y tenemos que crear uno de tipo clásico. Le damos a Classic, generamos uno nuevo, le damos a generate new token classic y aquí mismo tenemos
+47:0147 minutes, 1 secondque verificarlo vía email. Ingresamos el código de verificación que nos hayan enviado a nuestro correo, le damos a verify y en este caso tenemos que colocar el nombre y asignarle todos los permisos. Y también podemos modificar la
+47:1047 minutes, 10 secondsfecha de expiración. En este caso seleccionaré que no expire. Perfecto. Le damos también los permisos.
+47:1447 minutes, 14 secondsSeleccionamos todos los permisos. Una vez habiendo seleccionado todos los permisos, le damos a generate token. Se nos va a generar precisamente este nuevo token, el cual es este que se nos está
+47:2247 minutes, 22 secondsgenerando aquí mismo. Le damos a copiar y vamos a ingresarlo directamente en este box. Le damos a save. Y precisamente porque ya tenemos el access token y también hemos inicializado
+47:3047 minutes, 30 secondsDocker Desktop, ya podemos ahora sí performar acciones dentro de Github sin nosotros hacer absolutamente nada. Lo va a hacer nuestro agente. Entonces, queremos desplegar esta aplicación,
+47:3847 minutes, 38 secondsqueremos publicarla en la web. Hay dos pasos. En primer lugar es el que ya acabamos de comenzar. Tenemos que crear nuestro nuevo repositorio dentro de GitHop. Pero claro, nosotros no vamos a
+47:4647 minutes, 46 secondshacerlo. No va a ser nuestro agente porque ya tiene acceso al MCP Server de JithHop, ya tiene acceso a cada uno de los ends de GitHop. Perfecto. Entonces ese es el primer paso. Después una vez
+Chapter 35: Power Tip: Push Optimizado del Proyecto a GitHub
+47:5447 minutes, 54 secondsya hayamos creado el repositorio, tenemos que subirlo a Versel y Versel lo publicará por nosotros. Entonces, vamos a indicarle aquí lo siguiente. Por favor, necesito que hagas el push de mi
+48:0248 minutes, 2 secondsproyecto completo en su totalidad, el 100% a GitHop, creando un nuevo repositorio dedicado para el mismo. Y aquí un protipesante y es que
+48:0948 minutes, 9 secondsdependiendo de la tecnología que estemos usando, en este caso NextJS para la parte del front y del back, podemos también indicarle eso explícitamente a Antigravity para que pueda optimizar el
+48:1748 minutes, 17 secondspush a producción de nuestro proyecto en local hacia el GitHub. Entonces, también vamos a comentarle eso. Ten en cuenta que hemos usado la tecnología de Next JS en este caso para desarrollar nuestra
+48:2548 minutes, 25 secondsaplicación, tanto para el front para el back. Entonces hace el push optimizado para este esta tecnología. Perfecto. Y ahora lo que hará el agente Antigravity es crear un nuevo repositorio nuestra
+48:3348 minutes, 33 secondscuenta de git y mover todo este proyecto a ese nuevo repositorio sin nosotros hacer absolutamente nada. Una vez creado el repositorio, pasamos a desplegarlo con Versel. Perfecto. Antigravity ya
+48:4248 minutes, 42 secondshizo el push completo de nuestro proyecto de local a Jithob. Jithob lo tiene en la nube y ahora mismo podemos también acceder a este repositorio en GitHop que es precisamente el siguiente
+48:5048 minutes, 50 secondsde nombre Javit Tracker antigravity. Si nos damos cuenta, aquí está prácticamente todo nuestro proyecto.
+48:5448 minutes, 54 secondsPerfecto. Entonces, ahora el último paso, el despliegue a producción. En este caso usaremos la herramienta de Bell. Por esa razón es necesario que tengamos ya una cuenta creada. Al momento de crear una cuenta tendremos la
+49:0249 minutes, 2 secondssiguiente vista. Lo que tenemos que hacer es conectar nuestra cuenta de Versel con nuestra cuenta de JithH. Para ello, en primer lugar, tendremos que también ir a buscar nuestro proyecto, el
+49:0949 minutes, 9 secondscual, si por ejemplo en este caso busco, nos daremos cuenta que no lo encontramos. ¿Por qué? Porque tenemos que configurar nuestra aplicación de GitHop para que tenga acceso a dicho
+Chapter 36: Deploy en Vercel: Variables de Entorno y Publish
+49:1749 minutes, 17 secondsrepositorio. Entonces, le damos clic a la opción de configure GitHub App. Y aquí tenemos que seleccionar en este caso algunos repositorios. Por ejemplo, queremos aquí que Verel tenga acceso a
+49:2549 minutes, 25 secondsHavit Tracker antigravity. Entonces, le damos a save. Perfecto. Lo guardamos. Y ahora sí podemos tener acceso al proyecto de Havy Tracker antigravity. Le damos a importar. Y aquí se nos abre
+49:3349 minutes, 33 secondseste formulario, el cual es super importante tener en cuenta qué es lo que se tiene que hacer. En primer lugar, tenemos que asegurarnos de seleccionar el preset adecuado. Por ejemplo, en este caso, ya que hemos usado la tecnología
+49:4249 minutes, 42 secondsde NextJs, simplemente sería cuestión de seleccionar NextJs, ¿vale? Eso en primer lugar. después las variables de entorno y eso es algo que todavía no habíamos
+49:4949 minutes, 49 secondstocado hasta ahora y es que para hacer el despliegue tenemos que colocar todas las credenciales necesarias para las aplicaciones externas que estemos utilizando. Afortunadamente en este
+49:5749 minutes, 57 secondsproyecto solamente hemos utilizado una aplicación externa, todo lo demás es nuestro, es de nuestra aplicación. La única aplicación externa que estamos utilizando es la de Supabase. Y claro,
+50:0450 minutes, 4 secondsyo como sé exactamente dónde está las credenciales debase, pues podemos ir directamente a nuestro proyecto y en la carpeta principal, la cual sería en este caso el nombre de tu proyecto, que en
+50:1250 minutes, 12 secondseste caso pues ha sido Jav tracker, siempre está el archivo de punto ENV o bien pun ENV local como en este caso. Y aquí tenemos exactamente las credenciales. Esas son las variables que
+50:2050 minutes, 20 secondstenemos que introducir dentro de lo que se conoce como las environment variables. En este caso son dos, así que simplemente tenemos que hacer el copy paste de cada una. Por ejemplo, next,
+50:2850 minutes, 28 secondspublicabase URL. y copiamos acá exactamente lo mismo como un formato llave valor. Le damos añadir una segunda y hacemos lo mismo. De esta manera, al momento de hacer el despliegue a
+50:3550 minutes, 35 secondsproducción, nuestra aplicación una vez ya estando publicada seguirá comunicándose con todas las herramientas externas. Esto mismo pues tendremos que replicarlo si estamos usando herramientas externas como por ejemplo
+50:4450 minutes, 44 secondsGoogle Maps, la cual también tiene credenciales Google Sheets, recent para enviar emails, cloudinary por ahí tal vez algún CRM, Hubspot, Sales Force, cada uno de esos tienen sus credenciales
+50:5350 minutes, 53 secondspropias y son estas credenciales las cuales siempre también eso es muy importante, Antiravity las colocará en este archivo de punto en ENV, que básicamente pues es la denotación de las
+51:0151 minutes, 1 secondvariables entorno. Entonces cada una de esas gerenciales siempre tendremos que recurrir a este archivo y copiar y pegar exactamente las gerenciales que tengamos ahí. Entonces, una vez ya tengamos todo
+51:0851 minutes, 8 secondsesto, le damos a deploy y esperamos unos cuantos segundos a que se haga el despliegue de nuestra aplicación.
+51:1351 minutes, 13 secondsPerfecto. Y una vez haya terminado el proceso de despliegue de nuestra aplicación, tendremos la siguiente vista y tendremos que ingresar al siguiente link, el cual es el de dominios. Tenemos
+Chapter 37: La App de Habit Tracker en Producción
+51:2151 minutes, 21 secondsque darle clic al primero de estos. Le damos clic y precisamente aquí está nuestro proyecto, nuestra aplicación de Javit Tracker en la web. Entonces, si es
+51:2851 minutes, 28 secondsque tú ingresas desde cualquier dispositivo, desde cualquier navegador, podrás ver tu aplicación lista y funcionando. Y también podremos realizar exactamente las mismas acciones que
+51:3751 minutes, 37 secondsestábamos realizando, como por ejemplo, añadir un nuevo hábito. O bien poner ahí jugar con las vistas, quitar hábitos, marcar hábitos para que se vaya añadiendo aquí al progreso del total. Y
+51:4651 minutes, 46 secondsclaro, ya con esto pues has podido desplegar tu primera aplicación en la web desde cero, completamente desde cero. Y también, evidentemente pues no hemos escrito ni una sola línea de
+51:5451 minutes, 54 secondscódigo, lo cual lo hace incluso aún más impresionante. Entonces, muchas felicidades por haber llegado hasta aquí y por haber desplegado una aplicación de manera superrápida, siguiendo una
+52:0252 minutes, 2 secondsestructura bastante clara, el framework de cero producción en cinco pasos y también haciendo el despliegue de esta aplicación usando Google Antigravity,
+Chapter 38: Lo Que Se Viene: Antigravity Skills
+52:1052 minutes, 10 secondsque es de hecho lo que seguiremos viendo en los próximos videos. Así que si has llegado hasta acá, estoy seguro que ya no eres la misma persona que abrió este video y que ha cambiado la mentalidad de
+52:1752 minutes, 17 secondspasar de ser quien escribe las líneas de código a ser quien precisamente orquesta a quienes lo hacen, en este caso la inteligencia artificial. Gracias de verdad y no solo por el tiempo, sino
+52:2652 minutes, 26 secondstambién por la intención de querer aprender a pensar y a construir de manera distinta y mucho más efectiva. Y la próxima semana iremos un paso más arriba. Te voy a enseñar a darle skills
+52:3552 minutes, 35 secondsa tu agente de antigravity, que es básicamente lo más cercano que existe a día de hoy. Va a tener un equipo que aprende, recuerda y mejora contigo y en
+52:4352 minutes, 43 secondscada proyecto. Aprende y domina la inteligencia artificial mientras sea una ventaja y no un requisito. Nos vemos en el próximo
+
